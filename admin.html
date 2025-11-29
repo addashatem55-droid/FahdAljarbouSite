@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة التحكم</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<h1>لوحة التحكم المحلية</h1>
+
+<section>
+<h2>إضافة مقال</h2>
+<input type="text" id="articleTitle" placeholder="عنوان المقال">
+<textarea id="articleContent" placeholder="محتوى المقال"></textarea>
+<button onclick="addArticle()">حفظ المقال</button>
+</section>
+
+<section>
+<h2>إضافة فتوى</h2>
+<input type="text" id="fatwaQuestion" placeholder="السؤال">
+<textarea id="fatwaAnswer" placeholder="الجواب"></textarea>
+<button onclick="addFatwa()">حفظ الفتوى</button>
+</section>
+
+<section>
+<h2>إضافة PDF</h2>
+<input type="text" id="pdfName" placeholder="اسم الملف">
+<input type="text" id="pdfURL" placeholder="رابط PDF">
+<button onclick="addPDF()">حفظ PDF</button>
+</section>
+
+<section>
+<h2>إضافة فيديو يوتيوب</h2>
+<input type="text" id="videoTitle" placeholder="عنوان الفيديو">
+<input type="text" id="videoID" placeholder="معرف الفيديو">
+<button onclick="addVideo()">حفظ الفيديو</button>
+</section>
+
+<script src="admin.js"></script>
+</body>
+</html>

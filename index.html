@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فهد بن عبدالله الجربوع</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header>
+  <h1 id="siteTitle">فهد بن عبدالله الجربوع</h1>
+  <div>
+    <button id="langBtn" onclick="toggleLang()">EN</button>
+    <button id="themeBtn" onclick="toggleTheme()">الوضع الليلي</button>
+  </div>
+  <input type="text" id="searchInput" placeholder="ابحث هنا..." oninput="searchContent()">
+</header>
+
+<nav>
+  <button id="navHome" onclick="showPage('home')">الرئيسية</button>
+  <button id="navYoutube" onclick="showPage('youtube')">المقاطع</button>
+  <button id="navFatwa" onclick="showPage('fatwa')">الفتاوى</button>
+  <button id="navPDF" onclick="showPage('pdf')">ملفات PDF</button>
+</nav>
+
+<main>
+  <section id="home" class="active">
+    <h2>المقالات</h2>
+    <div id="articlesContainer"></div>
+  </section>
+
+  <section id="youtube">
+    <h2>مقاطع يوتيوب</h2>
+    <div id="videoContainer"></div>
+  </section>
+
+  <section id="fatwa">
+    <h2>الفتاوى</h2>
+    <div id="fatwaContainer"></div>
+  </section>
+
+  <section id="pdf">
+    <h2>ملفات PDF</h2>
+    <div id="pdfList"></div>
+  </section>
+</main>
+
+<script src="site.js"></script>
+</body>
+</html>
